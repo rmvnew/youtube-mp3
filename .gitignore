@@ -1,0 +1,71 @@
+**Arquivo:** `.gitignore`
+
+```gitignore
+# ---------------- Python / Build ----------------
+__pycache__/
+*.py[cod]
+*.pyo
+*$py.class
+*.pyd
+*.so
+.eggs/
+*.egg-info/
+build/
+dist/
+site/
+.wheels/
+pip-wheel-metadata/
+*.spec
+
+# ---------------- Virtual env ----------------
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# ---------------- Testes / Ferramentas ----------------
+.pytest_cache/
+.mypy_cache/
+.coverage
+.coverage.*
+htmlcov/
+.cache/
+.dmypy.json
+.pyre/
+.tox/
+
+# ---------------- Logs ----------------
+*.log
+logs/
+
+# ---------------- IDE / Editor ----------------
+.vscode/
+.idea/
+*.code-workspace
+
+# ---------------- SO ----------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------------- Artefatos do app ----------------
+downloads/
+*.mp3
+*.m4a
+*.wav
+*.webm
+temp_audio.*
+
+# ---------------- PyInstaller ----------------
+# Se NÃO quiser versionar os .spec, descomente a linha abaixo:
+# *.spec
+
+# ---------------- FFmpeg ----------------
+# Evita subir binários grandes. Remova estas linhas se quiser versioná-los
+# ffmpeg/bin/ffmpeg.exe
+# ffmpeg/bin/ffprobe.exe
+# ffmpeg/**/*.dll
+# ```
+
+Se você preferir manter os binários do FFmpeg versionados, recomendo usar **Git LFS** e remover as três linhas da seção “FFmpeg”.
